@@ -1,0 +1,154 @@
+/* Profile.css */
+
+.profile-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #f8f9fa; /* light grey background */
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  font-family: 'Roboto', sans-serif;
+}
+
+.profile-title {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #111;
+  text-align: center;
+}
+
+.profile-pic-section {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.profile-pic {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #0f71d1; /* Flipkart blue accent */
+  transition: transform 0.3s ease;
+}
+
+.profile-pic:hover {
+  transform: scale(1.05);
+}
+
+.profile-form input[type="text"],
+.profile-form input[type="email"],
+.profile-form input[type="file"] {
+  display: block;
+  width: 100%;
+  padding: 10px 14px;
+  margin-bottom: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  font-size: 1rem;
+}
+
+.profile-form input[type="file"] {
+  padding: 3px;
+}
+
+.btn-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.save-btn,
+.cancel-btn,
+.edit-btn,
+.reorder-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.save-btn {
+  background-color: #0f71d1;
+  color: #fff;
+}
+
+.save-btn:hover {
+  background-color: #095bb5;
+  transform: translateY(-2px);
+}
+
+.cancel-btn {
+  background-color: #e0e0e0;
+  color: #333;
+}
+
+.cancel-btn:hover {
+  background-color: #cfcfcf;
+  transform: translateY(-2px);
+}
+
+.edit-btn {
+  background-color: #0f71d1;
+  color: #fff;
+  margin-top: 1rem;
+}
+
+.edit-btn:hover {
+  background-color: #095bb5;
+  transform: translateY(-2px);
+}
+
+.profile-orders {
+  margin-top: 2rem;
+}
+
+.profile-orders h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 0.3rem;
+}
+
+.order-card {
+  background-color: #fff;
+  padding: 1rem 1.2rem;
+  margin-bottom: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.order-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.order-card p {
+  margin: 0.3rem 0;
+  font-size: 0.95rem;
+}
+
+.reorder-btn {
+  background-color: #0f71d1;
+  color: #fff;
+  margin-top: 0.5rem;
+}
+
+.reorder-btn:hover {
+  background-color: #095bb5;
+  transform: translateY(-2px);
+}
+
+@media screen and (max-width: 600px) {
+  .profile-container {
+    padding: 1rem;
+  }
+
+  .btn-group {
+    flex-direction: column;
+  }
+}

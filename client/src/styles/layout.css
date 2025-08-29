@@ -1,0 +1,141 @@
+/* Layout */
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #f5f5f5;
+  color: #333;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Navbar */
+.nav {
+  background: #222;
+  color: #fff;
+  padding: 1rem 2rem;
+}
+
+.nav-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.brand {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #ff9800;
+  text-decoration: none;
+}
+
+.links a {
+  text-decoration: none;
+  color: #ddd;
+  margin-left: 1rem;
+  transition: color 0.3s ease;
+}
+
+.links a:hover {
+  color: #ff9800;
+}
+
+/* Right side */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.profile-btn, .cart-btn {
+  padding: 0.5rem 1rem;
+  background: #ff9800;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.profile-btn:hover, .cart-btn:hover {
+  background: #e68900;
+}
+
+/* Badge */
+.cart-btn .badge {
+  position: absolute;
+  top: -5px;
+  right: -8px;
+  background: #dc3545;
+  color: #fff;
+  font-size: 12px;
+  font-weight: bold;
+  border-radius: 50%;
+  padding: 2px 5px;
+}
+
+/* Buttons */
+.btn {
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  font-weight: 600;
+  background: #000;
+  color: #fff;
+  transition: all 0.3s;
+}
+
+.btn:hover {
+  background: #27ae60;
+}
+
+/* Footer */
+.footer {
+  margin-top: auto;
+  text-align: center;
+  padding: 1rem;
+  background: #222;
+  color: #bbb;
+}
+
+/* Profile Page */
+.profile-page {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+.profile-info {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.profile-orders .order-item {
+  background: #fff;
+  padding: 0.8rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.reorder-btn {
+  background: #ff9800;
+  color: #000;
+  padding: 0.3rem 0.6rem;
+}
+
+.reorder-btn:hover {
+  background: #e68900;
+}

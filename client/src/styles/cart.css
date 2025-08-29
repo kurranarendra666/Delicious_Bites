@@ -1,0 +1,129 @@
+/* cart.css */
+.cart-page {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+.cart-page h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+  color: #222;
+}
+
+.cart-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.cart-item {
+  display: flex;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  align-items: center;
+  transition: transform 0.2s;
+}
+
+.cart-item:hover {
+  transform: scale(1.01);
+}
+
+.cart-item img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-right: 1rem;
+}
+
+.cart-info {
+  flex: 1;
+}
+
+.cart-info h3 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.cart-info p {
+  margin: 0.3rem 0 0.8rem;
+  font-weight: bold;
+  color: #444;
+}
+
+.cart-info button {
+  padding: 0.4rem 0.8rem;
+  background-color: #e74c3c;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.cart-info button:hover {
+  background-color: #c0392b;
+}
+
+h3 {
+  margin-top: 1.5rem;
+  text-align: right;
+  font-size: 1.3rem;
+}
+
+.checkout-btn {
+  display: block;
+  margin: 1rem 0 2rem auto;
+  padding: 0.6rem 1.2rem;
+  background-color: #27ae60;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.checkout-btn:hover {
+  background-color: #1e8449;
+}
+
+.cart-page button:focus {
+  outline: none;
+}
+
+/* Empty cart message */
+.cart-page > button {
+  display: block;
+  margin: 1.5rem auto;
+  padding: 0.6rem 1.2rem;
+  background-color: #3498db;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.cart-page > button:hover {
+  background-color: #2980b9;
+}
+
+/* Responsive */
+@media (min-width: 600px) {
+  .cart-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 900px) {
+  .cart-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}

@@ -1,0 +1,11 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const express_1 = require("express");
+const menu_controller_1 = require("./menu.controller");
+const auth_1 = require("../../middleware/auth");
+const router = (0, express_1.Router)();
+router.get('/', menu_controller_1.listMenu);
+router.post('/', (0, auth_1.auth)(['admin']), menu_controller_1.createItem);
+router.put('/:id', (0, auth_1.auth)(['admin']), menu_controller_1.updateItem);
+router.delete('/:id', (0, auth_1.auth)(['admin']), menu_controller_1.removeItem);
+exports.default = router;
